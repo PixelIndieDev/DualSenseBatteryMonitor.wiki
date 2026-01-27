@@ -35,7 +35,7 @@ Code | Meaning
 
 ### Standby in Bluetooth (1100 Series)
 These codes are specific to Bluetooth connections where the controller is connected to Windows but in a "low power" or "sleep" state. 
-**These error codes are NOT serious and are a normal occurrence.**
+**These error codes are NOT serious and are a normal occurrence if they take less than 8 seconds to resolve.**
 
 <!--StartFragment--><html><head></head><body>
 Code | Meaning | Suggestion
