@@ -8,12 +8,12 @@ Welcome to the official documentation for the DualSense Battery Monitor. This to
 New to the project? Use these links to get up and running quickly:
 * [Installation Guide](): How to download and set up the application.
 * [Configure Settings](): Configuring the applications settings.
-* [Supported Hardware](): Which controllers and connection methods (Bluetooth / USB) are supported.
+* [Supported Controllers](): Which controllers and connection methods (Bluetooth / USB) are supported.
 
 ## 🛠️ Features & Usage
 Learn how to make the most of the application's functionality.
 * [Understanding Icons & Statuses](): Learn what each icon and status means.
-* [Button mappings](): Check all button mappings related to the application.
+* [Button Mappings](): Check all button mappings related to the application.
 
 ## ❓ Troubleshooting
 Running into issues? Check these resources before opening an issue:
