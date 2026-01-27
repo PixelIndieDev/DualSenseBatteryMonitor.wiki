@@ -21,4 +21,4 @@ This page explains how to get the DualSense Battery Monitor running on your Wind
 > [!IMPORTANT]
 > If Windows SmartScreen appears, click "More Info" and then "Run Anyway."
 >
-> [Want to learn why Windows SmartScreen may appear?]()
+> [Want to learn why Windows SmartScreen may appear?](Why-does-Windows-SmartScreen-appear%3F)
