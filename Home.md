@@ -17,5 +17,5 @@ Learn how to make the most of the application's functionality.
 
 ## ❓ Troubleshooting
 Running into issues? Check these resources before opening an issue:
-* [Error Codes](): A breakdown of the battery level error codes.
-* [Common Questions](): Frequently asked questions.
+* [Error Codes](Error-Codes): A breakdown of the battery level error codes.
+* [Common Questions](Common-Questions): Frequently asked questions.
