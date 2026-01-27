@@ -25,3 +25,4 @@
 * [Main Repository](https://github.com/PixelIndieDev/DualSenseBatteryMonitor)
 * [Report a Bug](https://github.com/PixelIndieDev/DualSenseBatteryMonitor/issues)
 * [Latest Releases](https://github.com/PixelIndieDev/DualSenseBatteryMonitor/releases)
+
