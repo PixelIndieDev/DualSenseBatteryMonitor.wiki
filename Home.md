@@ -12,7 +12,7 @@ New to the project? Use these links to get up and running quickly:
 
 ## 🛠️ Features & Usage
 Learn how to make the most of the application's functionality.
-* [Understanding Icons & Statuses](): Learn what each icon and status means.
+* [Understanding Icons & Statuses](Understanding-Icons-&-Statuses): Learn what each icon and status means.
 * [Button Mappings](Button-Mappings): Check all button mappings related to the application.
 
 ## ❓ Troubleshooting
