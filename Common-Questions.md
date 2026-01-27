@@ -1,0 +1,20 @@
+### Should I use the Beta or Release version?
+I would recommend the release version for most users. The Beta versions are unstable and prone to bugs, but they might contain new features that need testing.
+
+### Why does Windows Smartscreen pop up when I try to run the application?
+See the explanation [here](Why-does-Windows-SmartScreen-appear%3F)
+
+### What does error code **** mean?
+See the error code explanations [here](Error-Codes)
+
+### Do I need to configure the settings when first-installing?
+No. The default settings will be fine for most users.
+
+### Does this app work with DualShock 4 (PS4) controllers? 
+No, this application only supports DualSense controllers as written [here](Supported-Controllers)
+
+### Will this cause input lag in games? 
+No. The application is made to be lightweight and consume as little as power as possible
+
+### Holding the PS button for ~1-1.5 sec keeps opening Steam Big Picture Mode/Steam overlay
+Go to Steam->Settings->Controller and disable "Guide button focuses Steam" and "Enable guide button chords for controller", then restart Steam (Fully exit Steam by going to Steam->Exit, and then start Steam again)
