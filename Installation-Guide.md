@@ -16,7 +16,7 @@ This page explains how to get the DualSense Battery Monitor running on your Wind
 ## Steps to Install
 1. Navigate to the [Releases](https://github.com/PixelIndieDev/DualSenseBatteryMonitor/releases) page and download the latest _Framework-dependent_ or _Self-contained_ .zip file.
 2. Extract the contents of the .zip to a folder of your choice.
-3. Run: Double-click DualSenseBatteryMonitor.exe.
+3. Run DualSenseBatteryMonitor.exe.
 
 > [!IMPORTANT]
 > If Windows SmartScreen appears, click "More Info" and then "Run Anyway."
