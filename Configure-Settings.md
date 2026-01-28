@@ -9,7 +9,9 @@ Learn how to configure the settings to your liking.
 2. **Right-click**: Find the DualSense Battery Monitor icon and right-click it.
 3. **Select settings**: Click on 'Settings' from the context menu that appears.
 
-You should now have something like this on screen: ![Zoomed in image of the DualSense Battery Monitor Settings using version 4.0.0 of the application](wiki_settings)
+You should now have something like this on screen:
+
+<img src="https://raw.githubusercontent.com/PixelIndieDev/DualSenseBatteryMonitor/refs/heads/main/wiki_images/wiki_settings.png" width="800" height="800" alt="Zoomed in image of the DualSense Battery Monitor Settings using version 4.0.0 of the application">
 
 ### Settings Explained
 #### Run on startup
