@@ -2,7 +2,7 @@ This page explains how to get the DualSense Battery Monitor running on your Wind
 
 ### Two versions are provided:
 * Framework-dependent (.NET 8.0 Desktop Runtime required on system)
-* Self-contained (no dependencies, you can just run the executable with its files)
+* Self-contained (no dependencies, you can just run the executable)
 
 ### Prerequisites
 * Windows 10 or 11.
