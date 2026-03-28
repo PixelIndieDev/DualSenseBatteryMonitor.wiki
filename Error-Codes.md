@@ -43,3 +43,10 @@ Code | Meaning | Suggestion
 1111 | Exception error occurred when trying to wake controller | Press any button on the controller
 1112 | Could not open controller when trying to wake | Press any button on the controller
 </body></html><!--EndFragment-->
+
+### Battery Stats (1200 Series)
+<!--StartFragment--><html><head></head><body>
+Code | Meaning |
+-- | -- |
+1200 | Exception error occurred when trying to save the battery stats to disk
+</body></html><!--EndFragment-->
