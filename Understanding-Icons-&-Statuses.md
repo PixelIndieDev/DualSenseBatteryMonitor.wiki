@@ -36,6 +36,26 @@
 
 <img src="https://raw.githubusercontent.com/PixelIndieDev/DualSenseBatteryMonitor/refs/heads/main/wiki_images/icon_guide/wiki_icon_guide_01.png" width="500" alt="icon guide combined show image 01">
 
+### Estimated battery duration (100% -> 0%)
+> The estimated battery duration displays how many hours and minutes a full charge would last approximately.
+> 
+> The estimated battery duration can be seen on the image above the battery icon.
+
+> [!NOTE]
+> This only appears when `Don't save battery stats` is turned **off** and `Show full charge duration` is turned **on**
+
+<img src="https://raw.githubusercontent.com/PixelIndieDev/DualSenseBatteryMonitor/refs/heads/main/wiki_images/icon_guide/wiki_icon_guide_01.png" width="500" alt="icon guide combined show image 01">
+
+### Estimated battery duration left
+> The Estimated battery duration left displays how many hours and minutes (approximately) you would be able to use your controller before it running out of battery.
+> 
+> The Estimated battery duration left can be seen on the image underneath the battery icon with the left text beneath it.
+
+> [!NOTE]
+> This only appears when `Don't save battery stats` is turned off and `Show battery time remaining` is turned **on**
+
+<img src="https://raw.githubusercontent.com/PixelIndieDev/DualSenseBatteryMonitor/refs/heads/main/wiki_images/icon_guide/wiki_icon_guide_01.png" width="500" alt="icon guide combined show image 01">
+
 ### Error codes
 > When an error code appears, the battery level will be replaced with the error code.
 > 
