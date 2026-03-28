@@ -20,6 +20,18 @@ When checked, the application will automatically launch every time you log into 
 #### Show low battery warning continuously
 By default, the "Low Battery" alert will only appear once per battery value for 5 seconds. As soon as the battery value gets lower, the application alerts you again. Checking this box keeps the warning visible on your screen until you either plug in the controller to charge or the battery level increases to a non-low battery level.
 
+#### Show battery time remaining
+Shows an estimate of how much battery playtime is left based on previously known drain rate.
+
+> [!IMPORTANT]
+> This setting ^ requires time to calibrate. PS5 controllers only report battery levels in increments of 12.5%, so the application must wait for the level to drop by at least 37.5% before it can calculate a reliable estimate. Progress is saved between sessions, as long as at least one chunk has been lost. Until enough data has been collected, the remaining time will display as `~--h --m`.
+
+#### Show full charge duration
+Shows an estimate of how long a full charge (from 100% -> 0%) lasts based on the observed drain rate.
+
+> [!IMPORTANT]
+> This setting ^ requires time to calibrate. PS5 controllers only report battery levels in increments of 12.5%, so the application must wait for the level to drop by at least 37.5% before it can calculate a reliable estimate. Progress is saved between sessions, as long as at least one chunk has been lost. Until enough data has been collected, the remaining time will display as `~--h --m`.
+
 #### Show error warning continuously
 If the application encounters a error or exception, it will display a error code. Enabling this setting keeps that error alert on-screen until the problem is resolved. Otherwise the alert stays on screen for 5 seconds.
 
