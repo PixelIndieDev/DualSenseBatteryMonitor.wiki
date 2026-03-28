@@ -35,6 +35,9 @@ Shows an estimate of how long a full charge (from 100% -> 0%) lasts based on the
 #### Show error warning continuously
 If the application encounters a error or exception, it will display a error code. Enabling this setting keeps that error alert on-screen until the problem is resolved. Otherwise the alert stays on screen for 5 seconds.
 
+#### Don't save battery stats
+Disables saving battery drain data to disk. Any saved stats will be deleted when turned off.
+
 #### Write exceptions/errors in log file 
 When enabled, the app will log technical details about any exception/errors into a log file named _DualSenseExceptionLog.log_. This will only happen when the application encounters exceptions or errors, if none are present, the file will not be created.
 
