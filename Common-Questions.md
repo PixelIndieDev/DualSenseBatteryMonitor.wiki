@@ -10,6 +10,9 @@ See the error code explanations [here](Error-Codes)
 ### Do I need to configure the settings when first-installing?
 No. The default settings will be fine for most users.
 
+### Why doesn’t the application update itself automatically?
+For security reasons. If my account were ever compromised, a malicious actor could push a version of the app containing malware. By requiring users to update manually, it gives them the chance to double-check for malware and for antivirus software to detect any threats before running.
+
 ### How long does it take to get a battery stat estimate?
 It depends on how fast the battery depletes. It requires a minimum of 10 minutes and a 12.5% battery drop.
 
