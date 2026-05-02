@@ -1,27 +1,27 @@
-### [[Home]]
+### 🏠 [[Home]]
 
 ---
 
-### Getting Started
+### 🚀 Getting Started
 * [[Installation Guide]]
 * [[Configure Settings]]
 * [[Supported Controllers]]
 
 ---
 
-### Features & Usage
+### 🛠️ Features & Usage
 * [[Understanding Icons & Statuses]]
 * [[Button Mappings]]
 
 ---
 
-### Troubleshooting
+### ❓ Troubleshooting
 * [[Error Codes]]
 * [[Common Questions]]
 
 ---
 
-### Resources
+### 🔗 Resources
 * [Report a Bug](https://github.com/PixelIndieDev/DualSenseBatteryMonitor/issues)
 * [Latest Releases](https://github.com/PixelIndieDev/DualSenseBatteryMonitor/releases)
 
