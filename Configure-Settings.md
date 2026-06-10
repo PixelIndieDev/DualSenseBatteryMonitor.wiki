@@ -20,6 +20,9 @@ When checked, the application will automatically launch every time you log into 
 #### Show low battery warning continuously
 By default, the "Low Battery" alert will only appear once per battery value for 5 seconds. As soon as the battery value gets lower, the application alerts you again. Checking this box keeps the warning visible on your screen until you either plug in the controller to charge or the battery level increases to a non-low battery level.
 
+#### Show battery level as a percentage
+By default, the application will only show the battery icon for the battery level. By enabling this setting the numerical percentage value will be rendered on top of the battery icon.
+
 #### Show battery time remaining
 Shows an estimate of how much battery playtime is left based on previously known drain rate.
 
