@@ -13,6 +13,9 @@ No. The default settings will be fine for most users.
 ### Why doesn’t the application update itself automatically?
 For security reasons. If my account were ever compromised, a malicious actor could push a version of the app containing malware. By requiring users to update manually, it gives them the chance to double-check for malware and for antivirus software to detect any threats before running.
 
+### Why does the battery percentage now accurately follow each percentage change of the battery?
+The DualSense controllers report battery levels in 0–8 steps. Therefore this application cannot display the exact percentage of the battery.
+
 ### How long does it take to get a battery stat estimate?
 It depends on how fast the battery depletes. It requires a minimum of 10 minutes and a 12.5% battery drop.
 
